@@ -37,7 +37,7 @@ Total: **8,712** lines of code across **41** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 273 · **Forks**: 6 · **Open issues**: 32 · **Contributors**: 2
+- **Stars**: 274 · **Forks**: 6 · **Open issues**: 32 · **Contributors**: 2
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **8,712** lines of code across **41** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 1 | 2 | 0 | 0 | 0 | 9 |
-| last60d | 2026-10-09 | 1 | 2 | 0 | 0 | 0 | 9 |
-| 90d | 2026-09-09 | 1 | 2 | 0 | 0 | 0 | 9 |
-| last180d | 2026-06-11 | 2 | 7 | 0 | 0 | 0 | 12 |
-| 360d | 2025-12-13 | 8 | 31 | 2 | 6 | 2 | 40 |
-| last720d | 2024-12-18 | 74 | 130 | 7 | 21 | 11 | 513 |
+| 30d | 2026-11-09 | 1 | 2 | 0 | 0 | 0 | 9 |
+| last60d | 2026-10-10 | 1 | 2 | 0 | 0 | 0 | 9 |
+| 90d | 2026-09-10 | 1 | 2 | 0 | 0 | 0 | 9 |
+| last180d | 2026-06-12 | 2 | 7 | 0 | 0 | 0 | 12 |
+| 360d | 2025-12-14 | 8 | 31 | 2 | 6 | 2 | 40 |
+| last720d | 2024-12-19 | 74 | 130 | 7 | 21 | 11 | 513 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for dotbins lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:53:50Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:54:22Z._
