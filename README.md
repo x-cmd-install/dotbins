@@ -47,12 +47,12 @@ Total: **8,712** lines of code across **41** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 1 | 2 | 0 | 0 | 0 | 9 |
-| last60d | 2026-10-20 | 1 | 2 | 0 | 0 | 0 | 9 |
-| 90d | 2026-09-20 | 1 | 2 | 0 | 0 | 0 | 9 |
-| last180d | 2026-06-22 | 2 | 6 | 0 | 0 | 0 | 12 |
-| 360d | 2025-12-24 | 8 | 31 | 1 | 6 | 2 | 40 |
-| last720d | 2024-12-29 | 74 | 130 | 7 | 21 | 11 | 513 |
+| 30d | 2026-11-20 | 1 | 2 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-21 | 1 | 2 | 0 | 0 | 0 | 9 |
+| 90d | 2026-09-21 | 1 | 2 | 0 | 0 | 0 | 9 |
+| last180d | 2026-06-23 | 2 | 5 | 0 | 0 | 0 | 11 |
+| 360d | 2025-12-25 | 8 | 31 | 1 | 6 | 2 | 40 |
+| last720d | 2024-12-30 | 74 | 130 | 7 | 21 | 11 | 513 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for dotbins lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:18:36Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:56:15Z._
