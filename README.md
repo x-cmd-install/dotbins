@@ -41,18 +41,18 @@ Total: **8,712** lines of code across **41** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 74 · **Merged PRs**: 130 · **Open PRs**: 7 · **Closed issues**: 21 · **Open issues**: 11 · **Commits**: 513
+- **Releases**: 74 · **Merged PRs**: 130 · **Open PRs**: 10 · **Closed issues**: 21 · **Open issues**: 11 · **Commits**: 513
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-28 | 1 | 2 | 0 | 0 | 0 | 9 |
-| 90d | 2026-09-28 | 1 | 2 | 0 | 0 | 0 | 9 |
-| last180d | 2026-06-30 | 2 | 5 | 0 | 0 | 0 | 11 |
-| 360d | 2026-01-01 | 8 | 31 | 1 | 6 | 2 | 40 |
-| last720d | 2025-01-06 | 74 | 130 | 7 | 21 | 11 | 513 |
+| 30d | 2026-11-28 | 0 | 0 | 3 | 0 | 0 | 0 |
+| last60d | 2026-10-29 | 1 | 2 | 3 | 0 | 0 | 9 |
+| 90d | 2026-09-29 | 1 | 2 | 3 | 0 | 0 | 9 |
+| last180d | 2026-07-01 | 2 | 5 | 3 | 0 | 0 | 11 |
+| 360d | 2026-01-02 | 8 | 31 | 4 | 6 | 2 | 40 |
+| last720d | 2025-01-07 | 74 | 130 | 10 | 21 | 11 | 513 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for dotbins lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:32:46Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:45:18Z._
